@@ -98,7 +98,10 @@ tcc-test-generator/
 
 ```bash
 # 1. Clone o repositório
-git clone https://github.com/seu-usuario/tcc-test-generator.git
+  #SSH
+    git clone git@github.com:PedroMenezes296/GeradorTestes-Junit-TCC.git
+  #HTTP
+    git clone https://github.com/PedroMenezes296/GeradorTestes-Junit-TCC.git
 cd tcc-test-generator
 
 # 2. Instale as dependências
